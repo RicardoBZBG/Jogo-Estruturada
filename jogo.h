@@ -10,6 +10,7 @@ typedef struct {
 
 typedef struct {
     int tipo;
+    Tabuleiro *tabuleiro;
 } JogadorTeclado;
 
 typedef struct {
@@ -20,9 +21,9 @@ typedef struct {
 
 void inicializarTabuleiro(Tabuleiro *ptTabuleiro);
 void desenharTabuleiro(Tabuleiro *ptTabuleiro);
-int verifcadorVencedor(Tabuleiro *ptTabuleiro);
+int verificadorVencedor(Tabuleiro *ptTabuleiro);
 void marcaJogada(Tabuleiro *ptTabuleiro, int x, int y, int tipo);
-void realizarJogadas(Tabuleiro *ptTabuleiro, JogadorTeclado *j);
+void realizarJogadas(JogadorTeclado *j);
 void configuraJogadores(Partida *ptPartida);
 void inicia(Partida *ptPartida);
 
