@@ -20,7 +20,7 @@ typedef struct {
 
 void inicializarTabuleiro(Tabuleiro *ptTabuleiro);
 void desenharTabuleiro(Tabuleiro *ptTabuleiro);
-int verifcadorVencedor(Tabuleiro *ptTabuleiro);
+int verificarVencedor(Tabuleiro *ptTabuleiro);
 void marcaJogada(Tabuleiro *ptTabuleiro, int x, int y, int tipo);
 void realizarJogadas(Tabuleiro *ptTabuleiro, JogadorTeclado *j);
 void configuraJogadores(Partida *ptPartida);
