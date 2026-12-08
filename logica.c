@@ -42,7 +42,7 @@ void desenharTabuleiro(Tabuleiro *tabuleiro)
     printf("\n");
 }
 
-int verifcadorVence(Tabuleiro *tabuleiro)
+int verificarVencedor(Tabuleiro *tabuleiro)
 {
     int soma;
 
@@ -136,7 +136,7 @@ void inicia(Partida *ptPartida)
         realizarJogadas(&ptPartida->t, jogadorAtual);
         jogadas++;
 
-        vencedor = verifcadorVencedor(&ptPartida->t);
+        vencedor = verificarVencedor(&ptPartida->t);
 
         if (vencedor == 0)
         {
